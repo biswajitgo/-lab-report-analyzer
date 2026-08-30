@@ -1,0 +1,17 @@
+streamlit
+pdfplumber
+pymupdf
+pandas
+pillow
+
+easyocr
+opencv-python
+numpy
+rapidfuzz
+
+chromadb
+sentence-transformers
+openai
+
+altair
+python-dotenv
